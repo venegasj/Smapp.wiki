@@ -7,7 +7,7 @@
 |4|User should be able post text|High|none|
 |5|User should be able to post pictures|High|none|
 |6|User should be able to post videos|High|none|
-|7|User should be able to updates posted content|High|none|
+|7|User should be able to update posted content|High|none|
 |8|User should be able to delete their posts|High|none|
 |9|User should be able to like others posts|High|none|
 |10|User should be able to share others posts|High|none|
