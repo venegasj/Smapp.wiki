@@ -12,3 +12,13 @@
 |9|User should be able to like others posts|High|none|
 |10|User should be able to share others posts|High|none|
 |11|User should be able to log out of account|High|none|
+|12|User should be able verify their identity|High|none|
+|13|User should be able to post content|High|none|
+|14|User should be able to view others posts|High|none|
+|15|User should be able to report others posts|High|none|
+|16|User should be able to contact customer service to get support|High|none|
+|17|User should be able contact customer service to ask questions|High|none|
+|18|User should be able contact customer service to make complaints|High|none|
+
+
+
